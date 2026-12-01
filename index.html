@@ -3,10 +3,12 @@
   <head>
     <title>the test site</title>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Electrolize&display=swap');
-    * {
-  font-family: "Electrolize", sans-serif;
-  font-weight: 400;
+    @import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+
+   * {
+  font-family: "Comfortaa", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
   font-style: normal;
 }
     body {
@@ -19,25 +21,31 @@
 
     .text1 {
       color: white;
-      display: block;
+      display: none;
+      text-align: center;
     }
     .text2 {
       color: white;
       display: none;
+      text-align: center;
     }
     .text3 {
       color: white;
       display: none;
+      text-align: center;
     }
     .text4 {
       color: white;
       display: none;
+      text-align: center;
     }
     .text5 {
-      display: none;
+      display: block;
+      text-align: center;
     }
     .text6 {
       display: none;
+      text-align: center;
     }
     .text7 {
       display: none;
@@ -59,6 +67,7 @@
     #run {
       background-color: #0096C7;
       border-radius: 15px;
+      padding: 5px 20px; 
       border: black solid 2px;
       transition: ease 0.2s;
     }
@@ -123,16 +132,19 @@
     border-radius: 50%;
     margin: 0;
     gap-space: 5px;
-    transform: translateY(1px)
+    transform: translateY(1px);
     }
     #checkbox:checked {
     background-color: red;
     border: solid white 2px;
     }
+    #checkbox:hover {
+      cursor: pointer;
+    }
 
     /*btn panel*/
 
-    /*2nd number is 480 when not in testing */
+    /*2nd number is 480 when not in testing for padding*/
 
     /*when testing its 153 */
 
@@ -144,9 +156,10 @@
       background-color: rgba(3,4,94,0.3);
       border: solid #0077B6 2px;
       border-radius: 15px;
-      padding: 10px 480px;
+      padding: 10px 153px;
       transition: background-color ease 0.5s;
       transition: border 0.3s ease;
+      transform: translateY(4px);
     }
     .button:hover {
       border: solid #48CAE4 2px;
@@ -206,7 +219,7 @@
         <h1>Html Emulator</h1>
         <textarea id="html" rows="20" cols="80" placeholder="Put HTML here..."></textarea> 
         <br> 
-        <button onclick="Emulator();" id="run">run</button>
+        <button onclick="Emulator();" id="run">Run</button>
        </div>
 
        <!--page 6???-->
@@ -234,15 +247,15 @@
 
        // defining
 
-        const text1 = document.querySelector(".text1")
-        const text2 = document.querySelector(".text2")
-        const text3 = document.querySelector(".text3")
-        const text4 = document.querySelector(".text4")
-        const text5 = document.querySelector(".text5")
-        const text6 = document.querySelector(".text6")
-        const text7 = document.querySelector(".text7")
-        const password = document.getElementById("passwordTest")
-        const wut = document.getElementById("wut")
+        const text1 = document.querySelector(".text1");
+        const text2 = document.querySelector(".text2");
+        const text3 = document.querySelector(".text3");
+        const text4 = document.querySelector(".text4");
+        const text5 = document.querySelector(".text5");
+        const text6 = document.querySelector(".text6");
+        const text7 = document.querySelector(".text7");
+        const password = document.getElementById("passwordTest");
+        const wut = document.getElementById("wut");
 
         // pages
 
